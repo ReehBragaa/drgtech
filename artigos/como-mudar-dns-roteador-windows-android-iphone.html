@@ -29,8 +29,8 @@
   "headline": "Como Mudar o DNS no Roteador, Windows, Android e iPhone",
   "description": "Tutorial definitivo para alterar servidores DNS no roteador e em todos os dispositivos: comparativo de velocidade (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9) e DNS Privado.",
   "inLanguage": "pt-BR",
-  "datePublished": "2026-11-06",
-  "dateModified": "2026-11-06",
+  "datePublished": "2026-10-03",
+  "dateModified": "2026-11-10",
   "mainEntityOfPage": "https://drgtech.com.br/artigos/como-mudar-dns-roteador-windows-android-iphone.html",
   "image": "https://drgtech.com.br/img/og-preview.png",
   "author": {
@@ -150,6 +150,7 @@
     </div>
     <nav class="mobile-nav" id="mobile-nav">
       <a href="../index.html" class="nav-link">← Voltar ao início</a>
+      <a href="../index.html#internet" class="nav-link">Internet</a>
     </nav>
   </header>
 
@@ -182,6 +183,53 @@
         <p>O Sistema de Nomes de Domínio (DNS) é o mecanismo central que traduz os nomes de sites que digitamos em endereços IP numéricos compreendidos pelos roteadores da internet. Por padrão, quando você contrata um plano de internet banda larga residencial ou plano móvel, seus dispositivos utilizam automaticamente os servidores DNS da sua operadora de telecomunicações.</p>
         <p>No entanto, os servidores DNS dos provedores comerciais costumam ser lentos, frequentemente sofrem instabilidades técnicas, mantêm registros de navegação para fins comerciais e podem falhar ao aplicar rotas otimizadas. Ao substituir os servidores DNS pelos grandes resolvedores globais independentes (como Cloudflare, Google ou Quad9), você ganha menor tempo de carregamento de páginas, proteção nativa contra phishing e maior privacidade. A seguir, ensinamos o passo a passo exato para trocar o DNS no roteador da sua casa e em cada aparelho individualmente.</p>
         <p class="applies-to"><strong>Aplica-se a:</strong> Windows 11/10, Android, iOS e todos os roteadores Wi-Fi</p>
+        <figure class="article-diagram">
+          <svg viewBox="0 0 738 160" role="img" aria-label="Fluxo técnico do guia — Como Mudar o DNS no Roteador, Windows, Android e iPhone">
+            <rect x="0" y="0" width="738" height="160" rx="12" fill="#f8fafc"/>
+            <text x="20" y="26" font-family="system-ui,Segoe UI,sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">Fluxo técnico do guia — Como Mudar o DNS no Roteador, Windows, Android e iPhone</text>
+            <text x="20" y="43" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#64748b">Roteiro recomendado de diagnóstico e resolução passo a passo</text>
+            <g>
+              <rect x="20" y="58" width="158" height="80" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <rect x="20" y="58" width="158" height="6" rx="3" fill="#7c3aed"/>
+              <circle cx="40" cy="82" r="11" fill="#7c3aed"/>
+              <text x="40" y="86" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#ffffff">1</text>
+              <text x="58" y="86" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#0f172a">Etapa 1</text>
+              <text x="32" y="109" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#334155">Qual o Melhor DNS em</text>
+              <text x="32" y="124" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#475569">Público Gratuito…</text>
+            </g><line x1="181" y1="98" x2="195" y2="98" stroke="#7c3aed" stroke-width="2" stroke-linecap="round"/>
+            <polygon points="197,98 190,93 190,103" fill="#7c3aed"/>
+            <g>
+              <rect x="200" y="58" width="158" height="80" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <rect x="200" y="58" width="158" height="6" rx="3" fill="#7c3aed"/>
+              <circle cx="220" cy="82" r="11" fill="#7c3aed"/>
+              <text x="220" y="86" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#ffffff">2</text>
+              <text x="238" y="86" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#0f172a">Etapa 2</text>
+              <text x="212" y="109" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#334155">Método 1: Trocar o no</text>
+              <text x="212" y="124" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#475569">DNS Diretamente…</text>
+            </g><line x1="361" y1="98" x2="375" y2="98" stroke="#7c3aed" stroke-width="2" stroke-linecap="round"/>
+            <polygon points="377,98 370,93 370,103" fill="#7c3aed"/>
+            <g>
+              <rect x="380" y="58" width="158" height="80" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <rect x="380" y="58" width="158" height="6" rx="3" fill="#7c3aed"/>
+              <circle cx="400" cy="82" r="11" fill="#7c3aed"/>
+              <text x="400" y="86" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#ffffff">3</text>
+              <text x="418" y="86" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#0f172a">Etapa 3</text>
+              <text x="392" y="109" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#334155">Método 2: Trocar o no</text>
+              <text x="392" y="124" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#475569">DNS Windows 11</text>
+            </g><line x1="541" y1="98" x2="555" y2="98" stroke="#7c3aed" stroke-width="2" stroke-linecap="round"/>
+            <polygon points="557,98 550,93 550,103" fill="#7c3aed"/>
+            <g>
+              <rect x="560" y="58" width="158" height="80" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <rect x="560" y="58" width="158" height="6" rx="3" fill="#7c3aed"/>
+              <circle cx="580" cy="82" r="11" fill="#7c3aed"/>
+              <text x="580" y="86" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#ffffff">4</text>
+              <text x="598" y="86" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#0f172a">Etapa 4</text>
+              <text x="572" y="109" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#334155">Método 3: Configurar</text>
+              <text x="572" y="124" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#475569">o DNS Privado no…</text>
+            </g>
+          </svg>
+          <figcaption>Resumo visual das etapas abordadas neste guia (Internet).</figcaption>
+        </figure>
 
         <h2 id="comparativo-melhores-dns-publicos">Qual o Melhor DNS Público Gratuito em 2026?</h2>
         <p>Antes de configurar, escolha o provedor de DNS que melhor atende às suas prioridades de navegação:</p>

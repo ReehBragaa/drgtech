@@ -103,24 +103,74 @@
       </div>
     </section>
 
-    <!-- Informational Long-Form Content for SEO & AdSense -->
+    <!-- Conteúdo educativo sobre segurança de senhas -->
     <article class="article-body">
       <h2>Por que utilizar senhas fortes geradas aleatoriamente?</h2>
-      <p>Ataques cibernéticos modernos utilizam robôs de força bruta (*Brute Force*) capazes de testar bilhões de combinações de senhas por segundo. Senhas baseadas em nomes de familiares, datas de aniversário ou sequências simples como <code>123456</code> ou <code>senha123</code> são descobertas instantaneamente por hackers.</p>
-      <p>Utilizar um gerador de senhas aleatórias garante que sua chave de acesso possua alta entropia, combinando letras maiúsculas, minúsculas, numerais e caracteres especiais sem nenhum padrão previsível.</p>
+      <p>Ataques automatizados de força bruta (<em>Brute Force</em>) e preenchimento de credenciais conseguem testar bilhões de combinações por segundo. Senhas baseadas em nomes, datas de aniversário ou padrões previsíveis como <code>123456</code> ou <code>senha123</code> são quebradas quase instantaneamente.</p>
+      <p>Um gerador criptográfico de senhas garante alta entropia ao combinar letras maiúsculas, minúsculas, números e símbolos sem qualquer padrão dedutível — seguindo as recomendações atuais da norma NIST SP 800-63B.</p>
 
-      <h2>Como salvar suas senhas com segurança?</h2>
-      <p>Como senhas aleatórias de 16 ou mais caracteres são difíceis de memorizar, a melhor prática recomendada por especialistas de segurança da informação é utilizar um **Gerenciador de Senhas Criptografado**.</p>
+      <h2>Referência prática de tamanho e força</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Comprimento</th>
+              <th>Conjunto de caracteres</th>
+              <th>Entropia aproximada</th>
+              <th>Uso recomendado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>12 caracteres</td>
+              <td>Maiúsculas + minúsculas + números + símbolos</td>
+              <td>~78 bits</td>
+              <td>Contas secundárias e cadastros simples</td>
+            </tr>
+            <tr>
+              <td>16 caracteres</td>
+              <td>Maiúsculas + minúsculas + números + símbolos</td>
+              <td>~104 bits</td>
+              <td>E-mails, redes sociais e bancos (padrão recomendado)</td>
+            </tr>
+            <tr>
+              <td>20 a 32 caracteres</td>
+              <td>Maiúsculas + minúsculas + números + símbolos</td>
+              <td>130 a 209 bits</td>
+              <td>Cofre de senhas, Wi-Fi WPA3 e contas administrativas</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Como guardar senhas longas com segurança?</h2>
+      <p>Como senhas aleatórias de 16 ou mais caracteres não foram feitas para memorização, a prática recomendada pelos padrões de segurança digital é armazená-las em um <strong>Gerenciador de Senhas Criptografado</strong>:</p>
       <ul>
-        <li><strong>Bitwarden:</strong> Gerenciador de código aberto gratuito com sincronização em nuvem segura e criptografia ponta a ponta.</li>
-        <li><strong>1Password:</strong> Excelente opção corporativa e pessoal para armazenar cartões e credenciais.</li>
-        <li><strong>Proton Pass:</strong> Focado em privacidade e integrado ao ecossistema de e-mail seguro.</li>
+        <li><strong>Bitwarden:</strong> Gerenciador de código aberto gratuito com sincronização em nuvem e criptografia ponta a ponta.</li>
+        <li><strong>1Password:</strong> Opção pessoal e corporativa com suporte a senhas, códigos 2FA e chaves de acesso (Passkeys).</li>
+        <li><strong>Proton Pass:</strong> Focado em privacidade, com aliases de e-mail integrados e código auditado.</li>
       </ul>
 
-      <h2>Segurança e Privacidade do Gerador DRGTECH</h2>
+      <h2>Segurança e Privacidade do Gerador DRGTech</h2>
       <div class="success-box">
         <div class="box-content">
-          <p><strong>Garantia de Privacidade:</strong> Este gerador utiliza a API nativa <code>window.crypto.getRandomValues()</code> do seu próprio navegador. Nenhum dado gerado nesta página é enviado, transmitido ou armazenado em nossos servidores.</p>
+          <p><strong>Processamento 100% local:</strong> Esta ferramenta utiliza a API criptográfica nativa <code>window.crypto.getRandomValues()</code> do seu próprio navegador. Nenhuma senha gerada é enviada, registrada ou armazenada em servidores externos.</p>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="related-articles">
+        <h2>Guias relacionados de segurança</h2>
+        <div class="related-grid">
+          <a href="artigos/como-criar-uma-senha-segura-e-forte.html" class="related-card">
+            <span class="related-card-title">Como Criar uma Senha Segura e Forte na Prática</span>
+          </a>
+          <a href="artigos/como-usar-passkeys-chaves-de-acesso-substituir-senhas-seguranca.html" class="related-card">
+            <span class="related-card-title">Como Usar Passkeys (Chaves de Acesso) para Substituir Senhas</span>
+          </a>
+          <a href="artigos/como-saber-se-email-senha-foram-vazados-internet.html" class="related-card">
+            <span class="related-card-title">Como Saber se Seu E-mail ou Senha Foram Vazados</span>
+          </a>
         </div>
       </div>
     </article>

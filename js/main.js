@@ -36,6 +36,15 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // ─── Helper: Normalize string for accent-insensitive search ───
+  function normalizeText(str) {
+    return String(str || '')
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .trim();
+  }
+
   // ─── Homepage Article Search ───
   const searchInput = document.getElementById('search-input');
   const articleCards = document.querySelectorAll('.article-card');
@@ -43,11 +52,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (searchInput && articleCards.length > 0) {
     searchInput.addEventListener('input', (e) => {
-      const query = e.target.value.toLowerCase().trim();
+      const query = normalizeText(e.target.value);
 
       articleCards.forEach(card => {
-        const title = card.dataset.title?.toLowerCase() || '';
-        const category = card.dataset.category?.toLowerCase() || '';
+        const title = normalizeText(card.dataset.title || card.querySelector('.card-title')?.textContent || '');
+        const category = normalizeText(card.dataset.category || '');
         const visible = !query || title.includes(query) || category.includes(query);
         card.style.display = visible ? 'flex' : 'none';
       });
@@ -251,44 +260,72 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ─── Feedback & Question Form handlers removed in v3.0 (editorial compliance) ───
 
-  // ─── Header Instant Search Autocomplete ───
+  // ─── Header Instant Search Autocomplete (powered by data/search-index.json) ───
   const headerSearchInput = document.getElementById('site-search-input');
   if (headerSearchInput) {
-    // Create dropdown container dynamically
     const dropdown = document.createElement('div');
     dropdown.className = 'search-autocomplete-dropdown';
     headerSearchInput.parentElement.appendChild(dropdown);
 
+    const isArticlePage = window.location.pathname.includes('/artigos/');
+    const indexPath = isArticlePage ? '../data/search-index.json' : 'data/search-index.json';
+    const linkPrefix = isArticlePage ? '' : 'artigos/';
+    let searchIndex = null;
+    let indexLoading = null;
+
+    function loadSearchIndex() {
+      if (searchIndex) return Promise.resolve(searchIndex);
+      if (indexLoading) return indexLoading;
+      indexLoading = fetch(indexPath)
+        .then(res => (res.ok ? res.json() : []))
+        .then(data => {
+          searchIndex = Array.isArray(data) ? data : [];
+          return searchIndex;
+        })
+        .catch(() => {
+          searchIndex = [];
+          return searchIndex;
+        });
+      return indexLoading;
+    }
+
+    function escapeHtml(s) {
+      return String(s || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    headerSearchInput.addEventListener('focus', () => { loadSearchIndex(); });
+
     headerSearchInput.addEventListener('input', (e) => {
-      const query = e.target.value.toLowerCase().trim();
+      const query = normalizeText(e.target.value);
 
       if (query.length < 2) {
         dropdown.style.display = 'none';
         return;
       }
 
-      // Filter existing cards or links
-      const allCards = document.querySelectorAll('.article-card');
-      const matches = [];
+      loadSearchIndex().then(items => {
+        const terms = query.split(/\s+/).filter(Boolean);
+        const matches = items.filter(item => {
+          const hay = normalizeText(`${item.title} ${item.excerpt} ${item.categoryName}`);
+          return terms.every(t => hay.includes(t));
+        });
 
-      allCards.forEach(card => {
-        const title = card.querySelector('.card-title')?.textContent || '';
-        const href = card.getAttribute('href') || '#';
-        if (title.toLowerCase().includes(query)) {
-          matches.push({ title, href });
+        if (matches.length > 0) {
+          dropdown.innerHTML = matches.slice(0, 6).map(m => `
+            <a href="${linkPrefix}${escapeHtml(m.slug)}.html" class="search-autocomplete-item">
+              <span>${escapeHtml(m.title)}</span>
+              <small style="display:block;color:var(--text-muted);font-size:0.75rem;">${escapeHtml(m.categoryName)}</small>
+            </a>
+          `).join('');
+        } else {
+          dropdown.innerHTML = `<div class="search-autocomplete-no-results">Nenhum guia encontrado para esse termo. Tente palavras mais simples ou navegue pelas categorias.</div>`;
         }
+        dropdown.style.display = 'block';
       });
-
-      if (matches.length > 0) {
-        dropdown.innerHTML = matches.slice(0, 5).map(m => `
-          <a href="${m.href}" class="search-autocomplete-item">
-            ${m.title}
-          </a>
-        `).join('');
-      } else {
-        dropdown.innerHTML = `<div class="search-autocomplete-no-results">Nenhum tutorial encontrado. Sua dúvida será registrada para criação!</div>`;
-      }
-      dropdown.style.display = 'block';
     });
 
     document.addEventListener('click', (e) => {

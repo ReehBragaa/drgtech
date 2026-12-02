@@ -29,7 +29,7 @@
   "headline": "Como Corrigir a Tela Azul DPC_WATCHDOG_VIOLATION no Windows 11",
   "description": "Solução completa para o erro DPC Watchdog Violation (0x00000133) no Windows 11: atualização de driver SATA AHCI, SSD e firmware.",
   "inLanguage": "pt-BR",
-  "datePublished": "2026-11-06",
+  "datePublished": "2026-08-14",
   "dateModified": "2026-11-06",
   "mainEntityOfPage": "https://drgtech.com.br/artigos/como-corrigir-tela-azul-dpc-watchdog-violation-windows-11.html",
   "image": "https://drgtech.com.br/img/og-preview.png",
@@ -142,6 +142,7 @@
     </div>
     <nav class="mobile-nav" id="mobile-nav">
       <a href="../index.html" class="nav-link">← Voltar ao início</a>
+      <a href="../index.html#windows" class="nav-link">Windows</a>
     </nav>
   </header>
 
@@ -174,6 +175,53 @@
         <p>O subsistema do Windows utiliza um mecanismo inteligente chamado DPC (Deferred Procedure Call) para permitir que os drivers de dispositivos adiem tarefas mais longas de processamento sem bloquear o processador em níveis de interrupção de hardware imediatos. Para garantir que nenhum driver monopolize a CPU indefinidamente, o Windows possui um temporizador sentinela chamado Watchdog.</p>
         <p>Se um driver permanecer ocupado executando uma rotina DPC por mais tempo do que o limite seguro estabelecido pelo kernel (geralmente acima de alguns milissegundos sem devolver o controle da fila), o Watchdog interrompe o sistema com o código de parada DPC_WATCHDOG_VIOLATION (0x00000133). Isso impede que a máquina congele de maneira irresponsiva sem gerar relatórios de diagnóstico. A seguir, detalhamos como resolver essa falha que historicamente afeta controladoras de armazenamento e placas sem fio.</p>
         <p class="applies-to"><strong>Aplica-se a:</strong> Windows 11 e Windows 10</p>
+        <figure class="article-diagram">
+          <svg viewBox="0 0 738 160" role="img" aria-label="Fluxo técnico do guia — Como Corrigir a Tela Azul DPC_WATCHDOG_VIOLATION no…">
+            <rect x="0" y="0" width="738" height="160" rx="12" fill="#f8fafc"/>
+            <text x="20" y="26" font-family="system-ui,Segoe UI,sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">Fluxo técnico do guia — Como Corrigir a Tela Azul DPC_WATCHDOG_VIOLATION no…</text>
+            <text x="20" y="43" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#64748b">Roteiro recomendado de diagnóstico e resolução passo a passo</text>
+            <g>
+              <rect x="20" y="58" width="158" height="80" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <rect x="20" y="58" width="158" height="6" rx="3" fill="#2563eb"/>
+              <circle cx="40" cy="82" r="11" fill="#2563eb"/>
+              <text x="40" y="86" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#ffffff">1</text>
+              <text x="58" y="86" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#0f172a">Etapa 1</text>
+              <text x="32" y="109" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#334155">Entendendo os do Bug</text>
+              <text x="32" y="124" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#475569">Parâmetros Check…</text>
+            </g><line x1="181" y1="98" x2="195" y2="98" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+            <polygon points="197,98 190,93 190,103" fill="#2563eb"/>
+            <g>
+              <rect x="200" y="58" width="158" height="80" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <rect x="200" y="58" width="158" height="6" rx="3" fill="#2563eb"/>
+              <circle cx="220" cy="82" r="11" fill="#2563eb"/>
+              <text x="220" y="86" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#ffffff">2</text>
+              <text x="238" y="86" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#0f172a">Etapa 2</text>
+              <text x="212" y="109" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#334155">Substituir o Driver</text>
+              <text x="212" y="124" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#475569">da Controladora…</text>
+            </g><line x1="361" y1="98" x2="375" y2="98" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+            <polygon points="377,98 370,93 370,103" fill="#2563eb"/>
+            <g>
+              <rect x="380" y="58" width="158" height="80" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <rect x="380" y="58" width="158" height="6" rx="3" fill="#2563eb"/>
+              <circle cx="400" cy="82" r="11" fill="#2563eb"/>
+              <text x="400" y="86" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#ffffff">3</text>
+              <text x="418" y="86" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#0f172a">Etapa 3</text>
+              <text x="392" y="109" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#334155">Atualizar o Firmware</text>
+              <text x="392" y="124" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#475569">da Unidade SSD</text>
+            </g><line x1="541" y1="98" x2="555" y2="98" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+            <polygon points="557,98 550,93 550,103" fill="#2563eb"/>
+            <g>
+              <rect x="560" y="58" width="158" height="80" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <rect x="560" y="58" width="158" height="6" rx="3" fill="#2563eb"/>
+              <circle cx="580" cy="82" r="11" fill="#2563eb"/>
+              <text x="580" y="86" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#ffffff">4</text>
+              <text x="598" y="86" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#0f172a">Etapa 4</text>
+              <text x="572" y="109" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#334155">Desativar a Rápida do</text>
+              <text x="572" y="124" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#475569">Inicialização Windows</text>
+            </g>
+          </svg>
+          <figcaption>Resumo visual das etapas abordadas neste guia (Windows).</figcaption>
+        </figure>
 
         <h2 id="parametros-bugcheck-133">Entendendo os Parâmetros do Bug Check 0x133</h2>
         <p>A tela azul DPC_WATCHDOG_VIOLATION possui dois modos operacionais principais descritos no primeiro parâmetro (Arg1) do despejo de memória minidump:</p>

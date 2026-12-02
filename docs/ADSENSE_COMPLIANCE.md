@@ -31,20 +31,15 @@ Em análise prévia pelo programa Google AdSense, o site recebeu a notificação
 
 ## 2. Ações Corretivas Executadas
 
-### 2.1 Separação Rigorosa entre Artigos Publicados e Rascunhos
-Adotou-se o modelo editorial v3.0:
-1. **Artigos Publicados (Aprovados):**
-   - Somente matérias que possuem arquivo editorial dedicado em data/editorial/<slug>.json ou que constam em staticAprovados no data/site.json.
-   - **Tamanho mínimo:** >= 900 palavras de texto corrido auditadas pelo script scripts/count_words.js.
-   - **Estrutura:** Introdução contextual, seções técnicas aprofundadas, comandos com sintaxe validada, advertências de segurança, FAQ exclusivo de 4 a 6 perguntas e citações a pelo menos 2 fontes oficiais de fabricantes/documentação técnica.
-   - **Monetização:** Somente estas páginas contêm o script de anúncios do AdSense.
-   - **Indexação:** obots: index, follow e presença ativa no sitemap.xml.
-
-2. **Artigos em Revisão / Rascunhos:**
-   - As entradas do repositório que ainda não atingiram o padrão editorial mínimo são renderizadas com cabeçalho de aviso (*"Guia resumido em revisão editorial"*).
-   - **Proteção contra penalidade:** Configurados com <meta name="robots" content="noindex, follow" />.
-   - **Inventário limpo:** **Sem script de anúncios** (substituído pelo meta tag passivo <meta name="google-adsense-account" content="..." /> que preserva a verificação da propriedade sem veicular anúncios).
-   - **Exclusão de sitemap:** Removidos do sitemap.xml para não consumir orçamento de rastreamento do Googlebot com conteúdo raso.
+### 2.1 Modelo Editorial Puro (v4.0 — Zero Rascunhos Públicos)
+Adotou-se o modelo editorial v4.0:
+1. **Exclusivamente Artigos Completos em Produção (34 guias):**
+   - Apenas matérias completas (`28` em `data/editorial/<slug>.json` + `6` estáticos revisados listados em `staticAprovados` no `data/site.json`) existem como arquivos HTML públicos em `artigos/`.
+   - **Zero rascunhos/zumbis no ar:** Os 87 arquivos HTML curtos/antigos foram fisicamente removidos de `artigos/` (os temas pendentes permanecem apenas como backlog interno em `data/dataset.json`). URLs descontinuadas respondem com a página `404.html` limpa e sem anúncios.
+   - **Tamanho mínimo e estrutura:** >= 900 palavras úteis auditadas por `scripts/count_words.js`, diagrama técnico SVG exclusivo, comandos validados, FAQ exclusivo, caixa de autor (`Renato Braga`), fontes oficiais e dados estruturados Schema.org (`Article`, `FAQPage`, `BreadcrumbList`).
+   - **Home sincronizada (`index.html`):** Gerada automaticamente por `scripts/generate_programmatic_seo.js` exibindo exclusivamente os 34 guias aprovados.
+   - **Busca global funcional:** Alimentada por `data/search-index.json` em todas as páginas de artigos e na Home, sem mensagens enganosas.
+   - **Monetização e Indexação:** Somente os 34 artigos aprovados carregam o script `adsbygoogle.js` e constam no `sitemap.xml` (junto às 7 páginas institucionais/ferramenta, totalizando 41 URLs).
 
 ### 2.2 Transparência Editorial e Autoria
 - **Editor Responsável:** Renato Braga (contato@drgtech.com.br), identificado em data/site.json, na página sobre.html, na nova politica-editorial.html e nos metadados estruturados Schema.org (Person).

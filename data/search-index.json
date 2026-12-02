@@ -1,0 +1,240 @@
+[
+  {
+    "slug": "como-resolver-armazenamento-sistema-cheio-iphone-ios",
+    "title": "Como Resolver Armazenamento do Sistema Cheio no iPhone (Dados do Sistema)",
+    "excerpt": "Guia definitivo para liberar espaço nos Dados do Sistema (antigo 'Outros') no iPhone: limpeza de cache de streaming, sincronização do…",
+    "category": "celular",
+    "categoryName": "Celular"
+  },
+  {
+    "slug": "como-criar-uma-senha-segura-e-forte",
+    "title": "Como Criar uma Senha Segura e Forte: Guia Completo e Diretrizes NIST",
+    "excerpt": "Aprenda a criar senhas fortes e inquebráveis baseadas nas diretrizes NIST: método das frases-senha (passphrases), gerenciadores e proteção…",
+    "category": "seguranca",
+    "categoryName": "Segurança"
+  },
+  {
+    "slug": "como-saber-se-email-e-falso-ou-golpe-phishing",
+    "title": "Como Saber se um E-mail é Falso ou Golpe de Phishing",
+    "excerpt": "Guia prático para identificar e-mails fraudulentos e phishing: inspeção de cabeçalhos SPF/DKIM/DMARC, URLs camufladas e engenharia social.",
+    "category": "seguranca",
+    "categoryName": "Segurança"
+  },
+  {
+    "slug": "como-corrigir-tela-azul-dpc-watchdog-violation-windows-11",
+    "title": "Como Corrigir a Tela Azul DPC_WATCHDOG_VIOLATION no Windows 11",
+    "excerpt": "Solução completa para o erro DPC Watchdog Violation (0x00000133) no Windows 11: atualização de driver SATA AHCI, SSD e firmware.",
+    "category": "windows",
+    "categoryName": "Windows"
+  },
+  {
+    "slug": "como-resolver-iphone-travado-tela-logo-maca-loop-boot",
+    "title": "Como Resolver iPhone Travado na Maçã ou Loop de Inicialização",
+    "excerpt": "Guia completo para destravar o iPhone travado na tela da maçã ou reiniciando em loop: reinício forçado, Modo de Recuperação e Restauração…",
+    "category": "celular",
+    "categoryName": "Celular"
+  },
+  {
+    "slug": "como-resolver-erro-interface-sistema-parou-system-ui-android",
+    "title": "Como Resolver o Erro 'A Interface do Sistema Parou' no Android",
+    "excerpt": "Solução definitiva para o travamento 'System UI parou' ou 'Interface do sistema não está respondendo' no celular Android: limpeza de…",
+    "category": "celular",
+    "categoryName": "Celular"
+  },
+  {
+    "slug": "como-corrigir-erro-download-pendente-google-play-store",
+    "title": "Como Corrigir o Erro 'Download Pendente' na Google Play Store",
+    "excerpt": "Passo a passo definitivo para resolver o travamento de download pendente na Play Store: fila de atualizações, limpeza de cache, otimização…",
+    "category": "celular",
+    "categoryName": "Celular"
+  },
+  {
+    "slug": "como-corrigir-erro-dns-probe-finished-nxdomain-navegador",
+    "title": "Como Corrigir o Erro DNS_PROBE_FINISHED_NXDOMAIN no Navegador",
+    "excerpt": "Guia completo para solucionar o erro DNS_PROBE_FINISHED_NXDOMAIN no Chrome e Edge: flushdns, troca para DNS público (1.1.1.1 / 8.8.8.8) e…",
+    "category": "internet",
+    "categoryName": "Internet"
+  },
+  {
+    "slug": "como-resolver-wifi-conectado-sem-acesso-internet-pc-celular",
+    "title": "Como Resolver Wi-Fi Conectado Sem Acesso à Internet no PC e Celular",
+    "excerpt": "Solução passo a passo para o aviso 'Wi-Fi Conectado, mas Sem Internet' no Windows e celular: falha de DHCP, conflito de IP, DNS e reinício…",
+    "category": "internet",
+    "categoryName": "Internet"
+  },
+  {
+    "slug": "como-usar-comandos-dism-sfc-windows-11-corrigir-erros",
+    "title": "Como Usar DISM e SFC no Windows 11 para Reparar Arquivos do Sistema",
+    "excerpt": "Guia técnico com a ordem correta para executar os comandos DISM e SFC no Windows 11, reparar o repositório de componentes e corrigir…",
+    "category": "windows",
+    "categoryName": "Windows"
+  },
+  {
+    "slug": "como-corrigir-erro-sem-servico-sim-invalido-iphone",
+    "title": "Como Corrigir o Erro 'Sem Serviço' ou 'SIM Inválido' no iPhone",
+    "excerpt": "Guia técnico para resolver problemas de rede móvel no iPhone: Sem Serviço, Buscando rede, SIM Inválido ou falha no eSIM com procedimentos…",
+    "category": "celular",
+    "categoryName": "Celular"
+  },
+  {
+    "slug": "como-proteger-arquivos-contra-ransomware-regra-backup-3-2-1",
+    "title": "Como Proteger Seus Arquivos Contra Ransomware com a Regra 3-2-1",
+    "excerpt": "Guia completo de defesa contra sequestro de dados e ransomware: implementação da regra de backup 3-2-1-1-0, cópias imutáveis e proteção de…",
+    "category": "seguranca",
+    "categoryName": "Segurança"
+  },
+  {
+    "slug": "como-corrigir-erro-0x800f081f-windows-update-dotnet-framework",
+    "title": "Como Corrigir o Erro 0x800F081F no Windows Update e .NET Framework",
+    "excerpt": "Guia passo a passo para solucionar o erro 0x800F081F no Windows 11 e 10: reparo de fontes do DISM, ativação do .NET Framework 3.5 e…",
+    "category": "windows",
+    "categoryName": "Windows"
+  },
+  {
+    "slug": "como-resolver-uso-disco-100-porcento-sysmain-wmi-provider-host",
+    "title": "Como Resolver Uso de Disco em 100% no Windows 11 com SysMain e WMI",
+    "excerpt": "Guia prático para solucionar o travamento de disco em 100% no Windows 11: desativação segura do SysMain, reparo do WMI Provider Host e…",
+    "category": "windows",
+    "categoryName": "Windows"
+  },
+  {
+    "slug": "como-corrigir-tela-azul-whea-uncorrectable-error-windows-11",
+    "title": "Como Corrigir a Tela Azul WHEA_UNCORRECTABLE_ERROR no Windows 11",
+    "excerpt": "Guia técnico para diagnosticar e solucionar o erro de parada WHEA Uncorrectable Error (0x00000124) no Windows 11: causas de hardware,…",
+    "category": "windows",
+    "categoryName": "Windows"
+  },
+  {
+    "slug": "como-recuperar-fotos-videos-apagados-lixeira-celular",
+    "title": "Como Recuperar Fotos e Vídeos Apagados da Lixeira do Celular",
+    "excerpt": "Guia completo para recuperar mídias excluídas no Android e iPhone: pasta Apagados Recentes, backups na nuvem (Google Fotos/iCloud) e mitos…",
+    "category": "celular",
+    "categoryName": "Celular"
+  },
+  {
+    "slug": "como-resolver-erro-dispositivo-incompativel-google-play-store",
+    "title": "Como Resolver o Erro 'Seu Dispositivo Não é Compatível com Esta Versão'",
+    "excerpt": "Solução prática para o erro de dispositivo incompatível na Google Play Store: verificação de arquitetura (32/64 bits), versão do Android e…",
+    "category": "celular",
+    "categoryName": "Celular"
+  },
+  {
+    "slug": "como-mudar-dns-roteador-windows-android-iphone",
+    "title": "Como Mudar o DNS no Roteador, Windows, Android e iPhone",
+    "excerpt": "Tutorial definitivo para alterar servidores DNS no roteador e em todos os dispositivos: comparativo de velocidade (1.1.1.1 vs 8.8.8.8 vs…",
+    "category": "internet",
+    "categoryName": "Internet"
+  },
+  {
+    "slug": "como-resolver-erro-err-connection-timed-out-chrome-edge",
+    "title": "Como Resolver o Erro ERR_CONNECTION_TIMED_OUT no Navegador",
+    "excerpt": "Guia prático para solucionar o erro ERR_CONNECTION_TIMED_OUT no Chrome e Edge: tempo limite de conexão esgotado, ajuste de MTU e firewall.",
+    "category": "internet",
+    "categoryName": "Internet"
+  },
+  {
+    "slug": "como-proteger-conta-whatsapp-contra-golpes-clonagem-sim-swap",
+    "title": "Como Proteger Sua Conta do WhatsApp Contra Golpes e SIM Swap",
+    "excerpt": "Guia definitivo para blindar o WhatsApp: ativação do PIN de 2 etapas, proteção contra clonagem por SMS, prevenção de SIM Swap e…",
+    "category": "seguranca",
+    "categoryName": "Segurança"
+  },
+  {
+    "slug": "como-saber-se-email-senha-foram-vazados-internet",
+    "title": "Como Saber se Seu E-mail e Senha Foram Vazados na Internet",
+    "excerpt": "Guia completo para checar vazamentos de dados: Have I Been Pwned, monitoramento de credenciais na dark web e plano de ação imediato.",
+    "category": "seguranca",
+    "categoryName": "Segurança"
+  },
+  {
+    "slug": "analise-tecnica-zero-day-cve-2026-68820-afd-sys-windows",
+    "title": "Análise Técnica do Zero-Day CVE-2026-68820 no afd.sys do Windows",
+    "excerpt": "Análise aprofundada da vulnerabilidade de elevação de privilégio Use-After-Free (CVE-2026-68820) no driver afd.sys (WinSock) e guia de…",
+    "category": "windows",
+    "categoryName": "Windows"
+  },
+  {
+    "slug": "como-resolver-tela-azul-system-service-exception-windows-11",
+    "title": "Como Resolver a Tela Azul SYSTEM_SERVICE_EXCEPTION no Windows 11",
+    "excerpt": "Passo a passo prático para corrigir o erro de parada SYSTEM_SERVICE_EXCEPTION (0x0000003B) no Windows 11 causado por drivers corrompidos…",
+    "category": "windows",
+    "categoryName": "Windows"
+  },
+  {
+    "slug": "como-resolver-erro-critical-process-died-boot-windows-11",
+    "title": "Como Resolver o Erro CRITICAL_PROCESS_DIED no Boot do Windows 11",
+    "excerpt": "Guia completo para solucionar o erro de parada Critical Process Died (0x000000EF) no Windows 11: reparo de inicialização, BCD, drivers e…",
+    "category": "windows",
+    "categoryName": "Windows"
+  },
+  {
+    "slug": "como-resolver-tela-azul-memory-management-windows-11",
+    "title": "Como Resolver a Tela Azul MEMORY_MANAGEMENT no Windows 11",
+    "excerpt": "Guia técnico para diagnosticar e solucionar o erro MEMORY_MANAGEMENT (0x0000001A) no Windows 11: teste de pentes de memória RAM e…",
+    "category": "windows",
+    "categoryName": "Windows"
+  },
+  {
+    "slug": "como-resolver-aviso-seguranca-fraca-wifi-celular-pc",
+    "title": "Como Resolver o Aviso 'Segurança Fraca' no Wi-Fi do Celular e PC",
+    "excerpt": "Guia completo para corrigir o alerta 'Segurança Fraca' no iPhone e Windows: migração de WPA/WPA2 (TKIP) para WPA2-AES (CCMP) ou WPA3 e…",
+    "category": "internet",
+    "categoryName": "Internet"
+  },
+  {
+    "slug": "como-configurar-dns-sobre-https-doh-chrome-firefox-edge",
+    "title": "Como Configurar DNS sobre HTTPS (DoH) no Chrome, Edge e Firefox",
+    "excerpt": "Guia técnico para ativar DNS over HTTPS (DoH) no navegador e no Windows 11: criptografia de consultas DNS contra espionagem de operadoras…",
+    "category": "internet",
+    "categoryName": "Internet"
+  },
+  {
+    "slug": "como-usar-passkeys-chaves-de-acesso-substituir-senhas-seguranca",
+    "title": "Como Usar Passkeys (Chaves de Acesso) para Substituir Senhas com Segurança",
+    "excerpt": "Guia definitivo sobre Passkeys: padrão FIDO2/WebAuthn, como configurar no Google, Apple e WhatsApp, imunidade a phishing e métodos de…",
+    "category": "seguranca",
+    "categoryName": "Segurança"
+  },
+  {
+    "slug": "bateria-celular-acaba-rapido",
+    "title": "Bateria do Celular Acaba Rápido? Veja Como Economizar de Verdade no Android",
+    "excerpt": "Bateria do celular que não dura nem meio dia? Descubra quais apps estão sugando sua bateria e como economizar de verdade no Android.",
+    "category": "celular",
+    "categoryName": "Celular"
+  },
+  {
+    "slug": "celular-travando-lento-android",
+    "title": "Celular Travando e Lento: Como Deixar Seu Android Mais Rápido Hoje Mesmo",
+    "excerpt": "Celular Android travando, lento e com apps fechando sozinhos? Veja como acelerar seu smartphone sem formatar e sem gastar nada.",
+    "category": "celular",
+    "categoryName": "Celular"
+  },
+  {
+    "slug": "impressora-offline-windows",
+    "title": "Como Resolver o Erro de Impressora Offline no Windows (Guia Completo 2026)",
+    "excerpt": "A impressora aparece como Offline no Windows? Siga este guia com 5 métodos diretos para resolver o problema em minutos, sem precisar de…",
+    "category": "windows",
+    "categoryName": "Windows"
+  },
+  {
+    "slug": "pendrive-boot-recuperacao-windows",
+    "title": "Como Criar um Pendrive de Boot e Recuperar o Windows (Guia Completo 2026)",
+    "excerpt": "Aprenda a criar um pendrive de boot oficial da Microsoft e recuperar o Windows 10 ou 11 que não liga, fazer diagnósticos no CMD e salvar…",
+    "category": "windows",
+    "categoryName": "Windows"
+  },
+  {
+    "slug": "remover-virus-computador-gratis",
+    "title": "Como Remover Vírus do Computador Sem Pagar Nada (Guia Definitivo 2026)",
+    "excerpt": "Computador lento, anúncios aparecendo do nada ou programas estranhos instalados? Siga este guia e remova vírus do seu PC gratuitamente,…",
+    "category": "seguranca",
+    "categoryName": "Segurança"
+  },
+  {
+    "slug": "wifi-caindo-como-resolver",
+    "title": "Wi-Fi Caindo o Tempo Todo? Veja Como Resolver no Celular e no PC (2026)",
+    "excerpt": "Internet caindo toda hora? Veja as causas e os 5 métodos diretos para resolver o Wi-Fi instável no celular Android e no computador Windows.",
+    "category": "internet",
+    "categoryName": "Internet"
+  }
+]

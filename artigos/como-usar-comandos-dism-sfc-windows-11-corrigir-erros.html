@@ -29,7 +29,7 @@
   "headline": "Como Usar DISM e SFC no Windows 11 para Reparar Arquivos do Sistema",
   "description": "Guia técnico com a ordem correta para executar os comandos DISM e SFC no Windows 11, reparar o repositório de componentes e corrigir travamentos.",
   "inLanguage": "pt-BR",
-  "datePublished": "2026-11-06",
+  "datePublished": "2026-09-02",
   "dateModified": "2026-11-06",
   "mainEntityOfPage": "https://drgtech.com.br/artigos/como-usar-comandos-dism-sfc-windows-11-corrigir-erros.html",
   "image": "https://drgtech.com.br/img/og-preview.png",
@@ -142,6 +142,7 @@
     </div>
     <nav class="mobile-nav" id="mobile-nav">
       <a href="../index.html" class="nav-link">← Voltar ao início</a>
+      <a href="../index.html#windows" class="nav-link">Windows</a>
     </nav>
   </header>
 
@@ -174,6 +175,53 @@
         <p>O Verificador de Arquivos do Sistema (SFC) e o Gerenciamento e Manutenção de Imagens de Implantação (DISM) são as ferramentas nativas mais poderosas da Microsoft para diagnosticar e restaurar arquivos corrompidos no Windows 11. Quando o computador apresenta lentidão inexplicável, erros ao abrir o Explorador de Arquivos, travamentos na Barra de Tarefas ou mensagens genéricas de falha de biblioteca DLL, essas duas ferramentas permitem recuperar a estabilidade operacional sem a necessidade de formatar o disco rígido ou reinstalar aplicativos do zero.</p>
         <p>No entanto, um dos erros mais comuns cometidos por usuários e técnicos iniciantes é executar apenas o comando SFC ou executá-los na ordem invertida. O utilitário SFC substitui versões corrompidas de arquivos do sistema a partir de um repositório compactado local armazenado na pasta WinSxS (Windows Side-by-Side). Se a própria imagem do repositório WinSxS estiver danificada por quedas de energia ou atualizações interrompidas, o SFC falhará e exibirá a mensagem de que não pôde corrigir os arquivos. Por essa razão, a documentação técnica da Microsoft estabelece como mandatório reparar previamente o repositório local com o DISM antes de rodar o SFC.</p>
         <p class="applies-to"><strong>Aplica-se a:</strong> Windows 11 (todas as versões) e Windows 10</p>
+        <figure class="article-diagram">
+          <svg viewBox="0 0 738 160" role="img" aria-label="Fluxo técnico do guia — Como Usar DISM e SFC no Windows 11 para Reparar Arquivos…">
+            <rect x="0" y="0" width="738" height="160" rx="12" fill="#f8fafc"/>
+            <text x="20" y="26" font-family="system-ui,Segoe UI,sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">Fluxo técnico do guia — Como Usar DISM e SFC no Windows 11 para Reparar Arquivos…</text>
+            <text x="20" y="43" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#64748b">Roteiro recomendado de diagnóstico e resolução passo a passo</text>
+            <g>
+              <rect x="20" y="58" width="158" height="80" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <rect x="20" y="58" width="158" height="6" rx="3" fill="#2563eb"/>
+              <circle cx="40" cy="82" r="11" fill="#2563eb"/>
+              <text x="40" y="86" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#ffffff">1</text>
+              <text x="58" y="86" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#0f172a">Etapa 1</text>
+              <text x="32" y="109" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#334155">Entenda a Função de</text>
+              <text x="32" y="124" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#475569">Técnica Cada…</text>
+            </g><line x1="181" y1="98" x2="195" y2="98" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+            <polygon points="197,98 190,93 190,103" fill="#2563eb"/>
+            <g>
+              <rect x="200" y="58" width="158" height="80" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <rect x="200" y="58" width="158" height="6" rx="3" fill="#2563eb"/>
+              <circle cx="220" cy="82" r="11" fill="#2563eb"/>
+              <text x="220" y="86" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#ffffff">2</text>
+              <text x="238" y="86" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#0f172a">Etapa 2</text>
+              <text x="212" y="109" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#334155">Abrir o Terminal ou</text>
+              <text x="212" y="124" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#475569">Prompt como…</text>
+            </g><line x1="361" y1="98" x2="375" y2="98" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+            <polygon points="377,98 370,93 370,103" fill="#2563eb"/>
+            <g>
+              <rect x="380" y="58" width="158" height="80" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <rect x="380" y="58" width="158" height="6" rx="3" fill="#2563eb"/>
+              <circle cx="400" cy="82" r="11" fill="#2563eb"/>
+              <text x="400" y="86" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#ffffff">3</text>
+              <text x="418" y="86" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#0f172a">Etapa 3</text>
+              <text x="392" y="109" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#334155">Diagnosticar e o com</text>
+              <text x="392" y="124" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#475569">Reparar Repositório…</text>
+            </g><line x1="541" y1="98" x2="555" y2="98" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+            <polygon points="557,98 550,93 550,103" fill="#2563eb"/>
+            <g>
+              <rect x="560" y="58" width="158" height="80" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <rect x="560" y="58" width="158" height="6" rx="3" fill="#2563eb"/>
+              <circle cx="580" cy="82" r="11" fill="#2563eb"/>
+              <text x="580" y="86" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#ffffff">4</text>
+              <text x="598" y="86" font-family="system-ui,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#0f172a">Etapa 4</text>
+              <text x="572" y="109" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#334155">Executar a Varredura</text>
+              <text x="572" y="124" font-family="system-ui,Segoe UI,sans-serif" font-size="10.5" fill="#475569">do SFC (System File…</text>
+            </g>
+          </svg>
+          <figcaption>Resumo visual das etapas abordadas neste guia (Windows).</figcaption>
+        </figure>
 
         <h2 id="diferenca-tecnica-dism-sfc">Entenda a Função Técnica de Cada Utilitário</h2>
         <p>Compreender o escopo de atuação de cada comando evita retrabalho e orienta o diagnóstico correto de falhas no sistema operacional Windows:</p>
